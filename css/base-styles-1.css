@@ -1,0 +1,72 @@
+/*
+    This section contains all of the easiest to change styles.
+    Changing variables here cause changes throughout the website, without needing to worry about breaking anything.
+    If you want to customize without any chance of something going wrong stay in this section.
+    I'll assume you have some familiarity with colors and just share the allowed formats.
+    The default colors here use every color format listed to give examples in use, but you should probably stick to one type when changing things.
+    When choosing colors, you can use:
+        Color names. Refer to https://www.w3schools.com/colors/colors_hex.asp for the 140 named colors and their Hex value equivalent.
+        sRGB color space:
+            Hex values (00 - FF)  #[red][green][blue]
+            RGB        (0 - 255)  rgb([red] [green] [blue])
+            HSL  (0-360, 0-100%)  hsl([hue]deg [saturation]% [lightness]%)
+        Other color spaces can be a little weird, but the following should have no issues displaying.
+            Display P3        (0 - 1)  color(display-p3 [red] [green] [blue])
+            LCH   (0-100%, 0+, 0-360)  lch([lightness]% [chroma] [hue])
+            OKLCH (0-100%, 0+, 0-360)  oklch([lightness]% [chroma] [hue])
+    RGB can control opacity as well, though you should probably avoid doing so on this website.
+    RGB opacity is any number from 0 (invisible) to 1 (opaque).
+        rgb([red] [green] [blue] / [opacity])
+
+*/
+:root {
+    --color-page-background:    #0F0F0F;
+    --color-page-text:          rgb(240 240 240);
+
+    --color-header-background:  DarkSlateGray;
+    --color-header-text:        hsl(0 100% 100%);
+
+    --color-pane-background:    color(display-p3 0.2 0.2 0.2);
+    --color-pane-text:          lch(95% 0 260);
+    --color-pane-divider:       oklch(95% 0 260);
+
+    --color-pill-background:    #000000;
+    --color-pill-text:          #FFFFFF;
+    --color-pill-border:        #FFFFFF;
+
+    --color-overlay-background: #000000;
+    --color-overlay-text:       #FFFFFF;
+
+    --header-height:            60px;
+}
+
+body {
+    margin:           0;
+    background-color: var(--color-page-background);
+    color:            var(--color-page-text);
+}
+
+/*
+    This class styles the navigation bar at the top of the page.
+    You shouldn't need to touch this, but you can delete it if you're using a single page and don't have a navigation bar in your html.
+*/
+.navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+    /*
+        You can change this between space-evenly & space-between, depending on which you prefer the look of.
+    */
+    justify-content: space-evenly;
+    background-color: var(--color-header-background);
+    color: var(--color-header-text);
+}
+.navigation a,
+.navigation a:visited {
+    color: inherit;
+    text-decoration: none;
+}
