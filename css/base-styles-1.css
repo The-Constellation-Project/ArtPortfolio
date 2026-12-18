@@ -1,4 +1,10 @@
 /*
+    By default, I'll be using a hyperlegible font for most text.
+    If you don't like how it looks, refer to https://fonts.google.com to find other fonts and embed them as needed.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&display=swap');
+
+/*
     This section contains all of the easiest to change styles.
     Changing variables here cause changes throughout the website, without needing to worry about breaking anything.
     If you want to customize without any chance of something going wrong stay in this section.
@@ -38,6 +44,35 @@
     --color-overlay-text:       #FFFFFF;
 
     --header-height:            60px;
+}
+
+/*
+    A few weights of our earlier imported font we can use anywhere we want.
+    As before, mess around until it feels right.
+*/
+.font-bold {
+    font-family: "Atkinson Hyperlegible Next", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+.font-semibold {
+    font-family: "Atkinson Hyperlegible Next", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+.font-normal {
+    font-family: "Atkinson Hyperlegible Next", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.font-light {
+    font-family: "Atkinson Hyperlegible Next", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
 }
 
 body {
