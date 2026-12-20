@@ -55,5 +55,82 @@
                 <a href="example-page-2.html">Example 2</a>
             </nav>
         </header>
+
+        <!--
+            The side panel section in this website is meant to hold information about yourself.
+            The default shows a profile picture, a summary of you, outside links, and a section that shows what type of work you're looking for.
+        -->
+        <aside class="side-panel">
+            <!--
+                Link your profile picture here. Make sure you have the right name and location.
+                I put it in /icons/ instead of /images/ to keep it separate from portfolio images.
+            -->
+            <img class="profile" src="../resources/icons/profile.png" alt="Profile picture">
+            <!--
+                Put in your username and give a short description of yourself.
+                I would recommend keeping the description about your art (or job titles if you have professional experience), or important parts of your identity.
+                For example:
+                    "Graphic designer with 5 years experience"
+                    "Trans pixel artist specializing in body horror"
+            -->
+            <h2 class="name">[USERNAME]</h2>
+            <p class="subtitle">[Brief bio]</p>
+            <hr>
+            <!--
+                Here's where you can collect all of your external links. If you have social media, you can link it here.
+                I've included a lot of default options, just comment out or delete anything you don't need.
+                Replace the link in href="[LINK]" with a hyperlink to your profile.
+            -->
+            <ul class="social-grid">
+                <li><a href="https://www.artstation.com/" target="_blank" rel="noopener"><img src="../resources/icons/ArtStation-logo.svg" alt="ArtStation"></a></li>
+                <li><a href="https://www.behance.net/" target="_blank" rel="noopener"><img src="../resources/icons/Behance-logo.svg" alt="Behance"></a></li>
+                <li><a href="https://www.deviantart.com/" target="_blank" rel="noopener"><img src="../resources/icons/DeviantArt-logo.svg" alt="DeviantArt"></a></li>
+                <li><a href="https://discord.com" target="_blank" rel="noopener"><img src="../resources/icons/Discord-logo.svg" alt="Discord Account"></a></li>
+                <li><a href="https://discord.gg" target="_blank" rel="noopener"><img src="../resources/icons/Discord-logo.svg" alt="Discord Server"></a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener"><img src="../resources/icons/GitHub-logo.svg" alt="GitHub"></a></li>
+                <li><a href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="../resources/icons/Instagram-logo.svg" alt="Instagram"></a></li>
+                <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener"><img src="../resources/icons/LinkedIn-logo.svg" alt="LinkedIn"></a></li>
+                <li><a href="https://www.twitter.com/" target="_blank" rel="noopener"><img src="../resources/icons/Twitter-logo.svg" alt="Twitter"></a></li>
+                <li><a href="https://x.com/" target="_blank" rel="noopener"><img src="../resources/icons/x-logo.svg" alt="x"></a></li>
+                <li><a href="https://www.youtube.com/" target="_blank" rel="noopener"><img src="../resources/icons/YouTube-logo.svg" alt="YouTube"></a></li>
+                <li><a href="" target="_blank" rel="noopener"><img src="" alt=""></a></li>
+            </ul>
+            <hr>
+            <!--
+                This section is to show potential clients what type of work you're accepting.
+                For example:
+                    "Long term projects"
+                    "Full time employment"
+                    "Freelance"
+                    "Contract"
+            -->
+            <section class="interests">
+                <h3>Interested in</h3>
+                <ul class="pills">
+                    <li>Interest one</li>
+                    <li>Interest two</li>
+                    <li>Interest three</li>
+                </ul>
+            </section>
+            <hr>
+            <!--
+            If you have specific types of jobs you're taking, here's a spot to put that.
+            I won't pretend to be in touch with your prices, so don't let the random numbers I used influence you.
+            For example:
+                $25 Headshot sketch
+                $75 Environment painting
+                $200 Sprite pack
+                $30 Hourly
+            -->
+            <section class="services">
+                <h3>Services offered</h3>
+                <ul>
+                    <li><span class="price">$40</span>Service 0</li>
+                    <li><span class="price">$60</span>Service 1</li>
+                    <li><span class="price">$80</span>Service 2</li>
+                </ul>
+            </section>
+        </aside>
+
     </body>
 </html>
