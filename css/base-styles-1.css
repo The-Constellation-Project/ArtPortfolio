@@ -105,3 +105,72 @@ body {
     color: inherit;
     text-decoration: none;
 }
+
+/*
+    This section controls the profile panel if you're using an ArtStation-like layout.
+    There's not much to touch here, but you can change the width a bit if you like.
+    If you want the panel to be floating, change the height and add a margin:
+        height: calc(99vh - var(--header-height));
+        margin: 5px;
+    If you want rounded corners, change the border radius. Not recommended if you do not have the panel floating.
+    Values over around 35px can start to look out of place unless everything on your site is relatively round.
+*/
+.side-panel {
+    position: fixed;
+    top: var(--header-height);
+    right: 0;
+    width: 20%;
+    height: calc(100vh - var(--header-height));
+    border-radius: 0px;
+    padding: 0 10px;
+    overflow-y: auto;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: var(--color-pane-background);
+    color: var(--color-pane-text);
+}
+/*
+    This controls styling of your profile picture.
+    I only controlled the width by default since most profile pictures are relatively square or circular, but you can add "height: [SIZE]" if needed.
+    "border-radius" controls how rounded the corners are. At 0% there is 0 rounding, and at 50% rounding it will be cropped to a circle.
+
+*/
+.profile-picture {
+    width: 35%;
+    margin-top: 100px;
+    border-radius: 0%;
+}
+ul {
+    list-style: none;
+}
+.social-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px;
+    padding: 10px;
+}
+/*
+    The spacing of the logos in the social grid is affected by these.
+    I would recommend playing with the padding until you're happy and skipping the flex values as the padding is slightly easier to predict the results of.
+    The first number in padding changes the top and bottom padding, while the second one controls the left and right.
+*/
+.social-grid li {
+    flex: 0 0 20%;
+    padding: 5px 5px;
+}
+.social-logo {
+    height: 40px;
+    width: 40px;
+    /*
+        If you want to make the logos less saturated, increase the number in grayscale. Values 1+ make them purely grayscale.
+        Brightness values below 1 decrease the brightness, while values over 1 increase it.
+    */
+    filter: grayscale(0) brightness(1);
+    /*
+        If the logos are blending into the background a bit too much you can use this to add a slight shadow.
+        Choose direction, size, and color. In the provided example, the color is set to black with 50% opacity using Hex values, where the additional values control the alpha channel.
+            drop-shadow([DISTANCE RIGHT]px [DISTANCE DOWN]px [SHADOW SIZE]px [COLOR])
+    */
+    filter: drop-shadow(0px 0px 2px #00000080);
+}
