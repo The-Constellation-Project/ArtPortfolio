@@ -43,6 +43,9 @@
     --color-overlay-background: #000000;
     --color-overlay-text:       #FFFFFF;
 
+    --color-price-background:   #2E7D32;
+    --color-price-text:         #FFFFFF;
+
     --header-height:            60px;
 }
 
@@ -192,4 +195,28 @@ ul {
   color: var(--color-pill-text);
   border: 2px solid var(--color-pill-border);
   border-radius: 5px;
+}
+/*
+    Services and price are used to style the "Services Offered" section.
+    It has a pretty similar set of options to the "Interested in" section, but the prices are the only part in pills.
+    If you want the prices to have a fully rounded background, pump up the border radius.
+    You shouldn't need to touch anything else in this section unless you're comfortable messing with code.
+*/
+.services ul {
+    padding: 0;
+}
+.services li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+.price {
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: var(--color-price-background);
+    color: var(--color-price-text);
+    border-radius: 10px;
+    white-space: nowrap;
 }
