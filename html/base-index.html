@@ -144,7 +144,68 @@
             <!--
                 The banner is completely optional. If you don't want one, just delete this line or comment it out.
             -->
-            <img class="banner" src="../resources/images/" alt="banner-image">
+            <img class="banner" src="../resources/images/banner-image.png" alt="banner-image">
+            <!--
+                Finally, the section actually showcasing your art.
+                If you're using multiple pages and this one just acts as page that links to individual projects, make the following change:
+                    "<a class="portfolio-item">"
+                        ↓
+                    "<a class="portfolio-item" href="[INSERT LINK TO OTHER PAGE HERE]">"
+                Other than that, make sure you update the image src to contain the proper link, update the alt text to be descriptive instead of just "Image [NUMBER]", and give the tile a name other than "Project [NUMBER]".
+                Make as many copies of the following section as needed, it will automatically add to the grid.
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="[IMAGE LINK HERE]" alt="[ALT TEXT HERE]">
+                            <span class="tile-name">[IMAGE TITLE]</span>
+                        </a>
+                    </li>
+            -->
+            <section class="portfolio">
+                <ul class="portfolio-mosaic">
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-0.png" alt="Image 0">
+                            <span class="tile-name">Project 0</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-1.png" alt="Image 1">
+                            <span class="tile-name">Project 1</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-2.png" alt="Image 2">
+                            <span class="tile-name">Project 2</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-3.png" alt="Image 3">
+                            <span class="tile-name">Project 3</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-4.png" alt="Image 4">
+                            <span class="tile-name">Project 4</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-5.png" alt="Image 5">
+                            <span class="tile-name">Project 5</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="portfolio-item">
+                            <img src="../resources/images/image-6.png" alt="Image 6">
+                            <span class="tile-name">Project 6</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
         </main>
     </body>
 </html>
