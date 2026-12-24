@@ -155,58 +155,89 @@
                 Make as many copies of the following section as needed, it will automatically add to the grid.
                     <li>
                         <a class="portfolio-item">
-                            <img src="[IMAGE LINK HERE]" alt="[ALT TEXT HERE]">
+                            <img src="[IMAGE LINK HERE]" alt="[ALT TEXT HERE]" style="cursor: zoom-in;">
                             <span class="tile-name">[IMAGE TITLE]</span>
                         </a>
                     </li>
+                Remove "style="cursor: zoom-in;"" from the img tags on pages that link to projects.
             -->
             <section class="portfolio">
                 <ul class="portfolio-mosaic">
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-0.png" alt="Image 0">
+                            <img src="../resources/images/image-0.png" alt="Image 0" style="cursor: zoom-in;">
                             <span class="tile-name">Project 0</span>
                         </a>
                     </li>
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-1.png" alt="Image 1">
+                            <img src="../resources/images/image-1.png" alt="Image 1" style="cursor: zoom-in;">
                             <span class="tile-name">Project 1</span>
                         </a>
                     </li>
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-2.png" alt="Image 2">
+                            <img src="../resources/images/image-2.png" alt="Image 2" style="cursor: zoom-in;">
                             <span class="tile-name">Project 2</span>
                         </a>
                     </li>
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-3.png" alt="Image 3">
+                            <img src="../resources/images/image-3.png" alt="Image 3" style="cursor: zoom-in;">
                             <span class="tile-name">Project 3</span>
                         </a>
                     </li>
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-4.png" alt="Image 4">
+                            <img src="../resources/images/image-4.png" alt="Image 4" style="cursor: zoom-in;">
                             <span class="tile-name">Project 4</span>
                         </a>
                     </li>
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-5.png" alt="Image 5">
+                            <img src="../resources/images/image-5.png" alt="Image 5" style="cursor: zoom-in;">
                             <span class="tile-name">Project 5</span>
                         </a>
                     </li>
                     <li>
                         <a class="portfolio-item">
-                            <img src="../resources/images/image-6.png" alt="Image 6">
+                            <img src="../resources/images/image-6.png" alt="Image 6" style="cursor: zoom-in;">
                             <span class="tile-name">Project 6</span>
                         </a>
                     </li>
                 </ul>
             </section>
         </main>
+        <!--
+            This section is the image viewer.
+            If you have a layout with multiple pages you can get rid of this on the page linking to your projects, but I would recommend keeping it in all other cases.
+        -->
+        <dialog class="image-viewer" aria-label="Image preview">
+            <button class="image-viewer-close" type="button" aria-label="Close preview">✖</button>
+            <img class="image-viewer-image" src="" alt="">
+        </dialog>
+        <!--
+            Also part of the image viewer. Don't touch this if you don't know what you're doing.
+        -->
+        <script>
+            const viewer = document.querySelector(".image-viewer");
+            const viewerImage = viewer.querySelector(".image-viewer-image");
+            const closeButton = viewer.querySelector(".image-viewer-close");
+
+            document.querySelectorAll(".portfolio-item img").forEach((image) => {
+                image.addEventListener("click", () => {
+                    viewerImage.src = image.src;
+                    viewerImage.alt = image.alt;
+                    viewer.showModal();
+                });
+            });
+            closeButton.addEventListener("click", () => viewer.close());
+            viewer.addEventListener("click", (event) => {
+                if (event.target === viewer)
+                    viewer.close();
+            });
+        </script>
+
     </body>
     <!--
         Don't forget to add your copyright information to the footer!
