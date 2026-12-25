@@ -277,7 +277,7 @@ ul {
 }
 
 /*
-    Image viewer, shouldn't need any changes
+    Image viewer, shouldn't need any changes.
 */
 .image-viewer {
     position: fixed;
@@ -319,9 +319,27 @@ ul {
 }
 
 /*
-    Footer, shouldn't need any changes
+    Footer, shouldn't need any changes.
 */
 .copyright {
     text-align: center;
     padding: 1rem;
+}
+
+/*
+    Mobile sizing, shouldn't need any changes.
+*/
+@media (max-width: 768px) {
+    .pane {
+        position: static;
+        width: auto;
+        height: auto;
+        overflow: visible;
+    }
+    .main {
+        margin-right: 0;
+    }
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
 }
