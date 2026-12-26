@@ -82,9 +82,9 @@ html, body {
     min-height: 100%;
 }
 body {
-    margin:           0;
+    margin: 0;
     background-color: var(--color-page-background);
-    color:            var(--color-page-text);
+    color: var(--color-page-text);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
