@@ -330,7 +330,7 @@ ul {
     Mobile sizing, shouldn't need any changes.
 */
 @media (max-width: 768px) {
-    .pane {
+    .side-panel {
         position: static;
         width: auto;
         height: auto;
@@ -339,7 +339,7 @@ ul {
     .main {
         margin-right: 0;
     }
-    .portfolio-grid {
+    .portfolio-mosaic {
         grid-template-columns: 1fr;
     }
 }
