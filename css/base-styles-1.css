@@ -203,7 +203,7 @@ ul {
   border-radius: 5px;
 }
 /*
-    Services and price are used to style the "Services Offered" section.
+    Services and price are used to style the "Services Offered" section, if you have it.
     It has a pretty similar set of options to the "Interested in" section, but the prices are the only part in pills.
     If you want the prices to have a fully rounded background, pump up the border radius.
     You shouldn't need to touch anything else in this section unless you're comfortable messing with code.
